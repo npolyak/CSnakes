@@ -1,4 +1,9 @@
 <Solution>
+  <Folder Name="/NickP.Tests/" />
+  <Folder Name="/NickP.Tests/SeparatePyTest/">
+    <Project Path="NickP.Tests/SeparatePyTest/PythonCode/PythonCode.csproj" />
+    <Project Path="NickP.Tests/SeparatePyTest/SimplePySeparateTests/SimplePySeparateTests.csproj" />
+  </Folder>
   <Folder Name="/Solution Items/">
     <File Path="../README.md" />
     <File Path="Directory.Build.props" />
